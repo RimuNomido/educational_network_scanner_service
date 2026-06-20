@@ -20,7 +20,7 @@
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com/yourusername/educational_network_scanner_service.git
+   git clone https://github.com/rimunomido/educational_network_scanner_service.git
    cd educational_network_scanner_service
    ```
 
